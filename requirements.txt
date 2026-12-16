@@ -1,0 +1,9 @@
+streamlit
+requests
+lxml
+pypdf
+python-docx
+python-dotenv
+google-genai
+openai
+groq

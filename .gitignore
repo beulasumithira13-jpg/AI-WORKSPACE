@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.streamlit/credentials.toml
+.streamlit/secrets.toml
+.streamlit/machine_id_v4
+streamlit.log
+streamlit-error.log
